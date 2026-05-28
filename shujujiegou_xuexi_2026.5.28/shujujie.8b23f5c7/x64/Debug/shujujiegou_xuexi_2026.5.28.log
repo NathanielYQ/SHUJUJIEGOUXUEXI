@@ -1,0 +1,3 @@
+﻿  point_1.cpp
+D:\C\code\shujujiegou_xuexi_2026.5.28\point_1.cpp(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  shujujiegou_xuexi_2026.5.28.vcxproj -> D:\C\code\shujujiegou_xuexi_2026.5.28\x64\Debug\shujujiegou_xuexi_2026.5.28.exe
